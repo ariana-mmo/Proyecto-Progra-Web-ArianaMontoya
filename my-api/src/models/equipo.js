@@ -2,10 +2,12 @@
 import sequelize from '../config/database.js'
 import { DataTypes } from 'sequelize'
 
+// mi tabla en sql (CONSTRUCTOR)
 const Equipo = sequelize.define('equipo', {
     id: {
     type: DataTypes.INTEGER,
     primaryKey: true,
+    // el id no se escribe, se atribuye
     autoIncrement: true
 },
     nombre: {
@@ -26,6 +28,7 @@ const Equipo = sequelize.define('equipo', {
     estado: {
     type: DataTypes.STRING,
     allowNull: false,
+    // por defecto esta disponible
     defaultValue: 'Disponible'
 }
 })

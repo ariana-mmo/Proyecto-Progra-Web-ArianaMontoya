@@ -14,6 +14,8 @@ const router = createBrowserRouter([
 ]);
 
 createRoot(document.getElementById('root')).render(
+
+    // ayuda a detectar posibles problemas durante el desarrollo 
     <StrictMode>
         <EquipoProvider>
             <RouterProvider router={router} />

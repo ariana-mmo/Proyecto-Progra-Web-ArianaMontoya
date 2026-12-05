@@ -1,7 +1,9 @@
+// se importa modelo y repositorio (clase)
 
 import model from '../models/equipo.js'
 import RepositoryBase from '../repositories/RepositoryBase.js';
 
+//  Se crea un objeto de la clase RepositoryBase utilizando modelo Equipo
 const repository = new RepositoryBase(model);
 
 const findAll = async (req, resp) => {
@@ -17,6 +19,9 @@ const findOne = async (req, resp) => {
 const create = async (req, resp) => {
     const payload = req.body;
 
+
+    // =========================== VALIDACION =========================================
+    
 if (!payload.nombre || !payload.marca || !payload.categoria)
     return resp.status(400).json({
     success: false,
