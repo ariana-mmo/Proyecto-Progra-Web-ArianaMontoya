@@ -1,5 +1,5 @@
     // Dirección de mi API desplegada en Vercel (la cambio cuando despliegue el backend)
-    const BASE_URL = 'http://localhost:3005'
+    const BASE_URL = 'https://inventario-api-nine.vercel.app'
 
     const request = async (method, path, body) => {
     const headers = { 'Content-Type': 'application/json' };
