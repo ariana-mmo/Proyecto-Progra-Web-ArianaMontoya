@@ -1,0 +1,38 @@
+    .formulario {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid var(--lila-claro);
+    }
+
+    .formulario h2 {
+    width: 100%;
+    margin: 0;
+    }
+
+    .formulario input,
+    .formulario select {
+    flex: 1 1 200px;
+    padding: 8px;
+    border: 1px solid var(--lila);
+    border-radius: 6px;
+    }
+
+    .botones {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+    }
+
+    button.secundario {
+    background-color: #aaa;
+    }
+
+    .error {
+    color: #c0392b;
+    width: 100%;
+    margin: 0;
+    }

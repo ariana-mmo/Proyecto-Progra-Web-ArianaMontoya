@@ -1,0 +1,32 @@
+/* Colores lila del proyecto (se usan en todos los componentes) */
+:root {
+    --lila-oscuro: #6a4c93;
+    --lila: #9b72cf;
+    --lila-claro: #e9dcf7;
+    --fondo: #f7f2fc;
+    }
+
+    body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--fondo);
+    color: #333;
+    }
+
+    h1, h2 {
+    color: var(--lila-oscuro);
+    }
+
+    button {
+    background-color: var(--lila);
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    margin: 2px;
+    border-radius: 6px;
+    cursor: pointer;
+    }
+
+    button:hover {
+    background-color: var(--lila-oscuro);
+}

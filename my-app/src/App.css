@@ -1,0 +1,11 @@
+.contenedor {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    }
+
+    .mensaje {
+    background-color: var(--lila-claro);
+    padding: 10px;
+    border-radius: 6px;
+}

@@ -1,0 +1,25 @@
+    table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    }
+
+    th {
+    background-color: var(--lila);
+    color: white;
+    padding: 10px;
+    }
+
+    td {
+    padding: 8px;
+    border-bottom: 1px solid var(--lila-claro);
+    text-align: center;
+    }
+
+    button.peligro {
+    background-color: #c0392b;
+    }
+
+    .vacio {
+    font-style: italic;
+}
